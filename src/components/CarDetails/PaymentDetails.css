@@ -1,0 +1,55 @@
+/* Payment Section Styles */
+.payment-details-grid {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 1rem;
+	margin-top: 1rem;
+	background: #f8f9fa;
+	border-radius: 8px;
+	padding: 1rem;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.payment-row {
+	display: flex;
+	flex-direction: column;
+	background: #fff;
+	border-radius: 6px;
+	padding: 0.75rem 1rem;
+	box-shadow: 0 1px 4px rgba(0,0,0,0.03);
+	margin-bottom: 0.5rem;
+}
+
+.payment-label {
+	font-weight: 600;
+	color: #3949ab;
+	margin-bottom: 0.25rem;
+}
+.payment-value {
+	font-size: 1.1rem;
+	color: #222;
+	margin-bottom: 0.15rem;
+}
+.payment-type {
+	font-size: 0.95rem;
+	color: #757575;
+}
+
+@media (max-width: 900px) {
+	.payment-details-grid {
+		gap: 0.75rem;
+		padding: 0.75rem;
+	}
+}
+
+@media (max-width: 600px) {
+	.payment-details-grid {
+		flex-direction: column;
+		gap: 0.5rem;
+		padding: 0.5rem;
+	}
+	.payment-row {
+		padding: 0.5rem 0.75rem;
+		margin-bottom: 0.5rem;
+	}
+}

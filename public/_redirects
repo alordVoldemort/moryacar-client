@@ -1,0 +1,8 @@
+# Netlify redirects file for React Router
+# This tells Netlify to serve index.html for all routes that don't match static files
+
+# API calls should go to your backend
+/api/*  https://moryacars.onrender.com/api/:splat  200
+
+# All other routes should serve the React app
+/*    /index.html   200
